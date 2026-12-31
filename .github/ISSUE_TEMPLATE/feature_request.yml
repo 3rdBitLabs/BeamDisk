@@ -28,7 +28,7 @@ body:
     id: setup
     attributes:
       label: Your setup (if relevant)
-      description: Your storage server or SAN, its software, and your network, if the request depends on them.
+      description: Your NAS, storage server or SAN, its software, and your network, if the request depends on them.
 
   - type: textarea
     id: alternatives
