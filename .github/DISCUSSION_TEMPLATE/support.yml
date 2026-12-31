@@ -38,7 +38,7 @@ body:
   - type: input
     id: server
     attributes:
-      label: Storage server and its software version
+      label: NAS, storage server or SAN, and its software version
       placeholder: "TrueNAS 25.10"
     validations:
       required: true
