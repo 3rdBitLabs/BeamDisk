@@ -77,7 +77,7 @@ BeamDisk connects a Mac with Apple Silicon to iSCSI storage on a server, a NAS, 
 
 - A Mac with Apple Silicon (M1 or later)
 - macOS 27 or later
-- An iSCSI target on a storage server or SAN. Tested with TrueNAS and Linux LIO / targetcli.
+- An iSCSI target on a NAS, storage server or SAN. Tested with TrueNAS and Linux LIO / targetcli.
 - Wired Ethernet recommended
 
 The [compatibility page](https://beamdisk.app/docs/reference/compatibility/) has the details.
@@ -115,7 +115,7 @@ A few things help us reproduce quickly:
 
 - Your BeamDisk version - BeamDisk → **About BeamDisk**, with the window in front
 - Your Mac's model and macOS version - e.g. *Mac mini M4, macOS 27.0.1*
-- Your storage server or SAN and its software version, and how it's connected - e.g. *TrueNAS 25.10, 10 GbE, wired*
+- Your NAS, storage server or SAN and its software version, and how it's connected - e.g. *TrueNAS 25.10, 10 GbE, wired*
 - The disk's state in BeamDisk and since when, and the **Last event** on its page, with its time
 - BeamDisk's **Recent messages** - click the clock button at the bottom of the window's sidebar
 - What you did, what you expected, and what happened
@@ -127,7 +127,7 @@ A few things help us reproduce quickly:
 If you've measured BeamDisk on your own setup, post the results in the [Benchmarks discussion category](https://github.com/3rdBitLabs/BeamDisk/discussions). Helpful details:
 
 - Mac model, chip and memory
-- Storage server or SAN, its software version, and the pool or disks behind the LUN
+- NAS, storage server or SAN, its software version, and the pool or disks behind the LUN
 - Network: link speed, MTU, and what's between the Mac and the server
 - A screenshot of [Test Speed](https://beamdisk.app/docs/performance/test-speed/)'s results
 
